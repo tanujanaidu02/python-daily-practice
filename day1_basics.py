@@ -1,3 +1,4 @@
+#day 1 practice problems
 #problem 1
 marks = [45, 82, 60, 91, 33]
 for m in marks:
